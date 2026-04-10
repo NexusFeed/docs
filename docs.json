@@ -1,122 +1,136 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "NexusFeed",
+  "description": "Real-time LTL fuel surcharge and ABC liquor license data for AI agents. 10 national LTL carriers, 5 state ABC boards, every response signed with a verifiability block.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0B6FFF",
+    "light": "#4F9BFF",
+    "dark": "#054BB3"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://nexusfeed.dev"
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Getting Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "development"
+              "authentication",
+              "verifiability"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Products",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "products/ltl-fuel-surcharge",
+              "products/abc-license-lookup"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "LTL Carriers",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "carriers/odfl",
+              "carriers/saia",
+              "carriers/estes",
+              "carriers/abf",
+              "carriers/rl-carriers",
+              "carriers/tforce",
+              "carriers/xpo",
+              "carriers/sefl",
+              "carriers/averitt",
+              "carriers/fedex-freight"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "ABC States",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "states/california-abc",
+              "states/texas-tabc",
+              "states/new-york-sla",
+              "states/florida-dbpr",
+              "states/illinois-ilcc"
+            ]
+          },
+          {
+            "group": "MCP Server",
+            "pages": [
+              "mcp/install",
+              "mcp/tools"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
-            ]
-          },
-          {
-            "group": "Endpoint examples",
-            "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
-            ]
-          }
-        ]
+        "tab": "API Reference",
+        "openapi": "https://api.nexusfeed.dev/openapi.json"
       }
     ],
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "LTL on RapidAPI",
+          "href": "https://rapidapi.com/ladourv/api/ltl-fuel-surcharge-api",
+          "icon": "truck"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "ABC on RapidAPI",
+          "href": "https://rapidapi.com/ladourv/api/abc-license-compliance-api",
+          "icon": "id-card"
+        },
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/NexusFeed/nexusfeed-mcp",
+          "icon": "github"
         }
       ]
     }
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "GitHub",
+        "href": "https://github.com/NexusFeed/nexusfeed-mcp"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Get an API key",
+      "href": "https://rapidapi.com/ladourv/api/ltl-fuel-surcharge-api"
     }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+      "github": "https://github.com/NexusFeed"
+    },
+    "links": [
+      {
+        "header": "Products",
+        "items": [
+          {"label": "LTL Fuel Surcharge API", "href": "/products/ltl-fuel-surcharge"},
+          {"label": "ABC License Lookup API", "href": "/products/abc-license-lookup"},
+          {"label": "MCP Server", "href": "/mcp/install"}
+        ]
+      },
+      {
+        "header": "Resources",
+        "items": [
+          {"label": "API Reference", "href": "/api-reference"},
+          {"label": "Verifiability", "href": "/verifiability"},
+          {"label": "GitHub", "href": "https://github.com/NexusFeed/nexusfeed-mcp"}
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "indexing": "all"
   }
 }
