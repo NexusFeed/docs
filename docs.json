@@ -131,6 +131,9 @@
     ]
   },
   "seo": {
-    "indexing": "all"
+    "indexing": "all",
+    "metatags": {
+      "google-site-verification": "ewNIDNYkzihcuxx8BietZeW0NMo9Ol_h2s8wCXSc1m0"
+    }
   }
 }
